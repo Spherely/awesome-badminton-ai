@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "categories": [
     {
       "id": "consumer-apps",
@@ -155,7 +155,7 @@
         "iOS"
       ],
       "verifiedAt": "2026-12-11",
-      "summary": "Offline iPhone badminton rally clipper & post-match review app (v1.1.0): detects active rallies on-device, supports 0.1s boundary trimming, merged highlight export, automatic court calibration, and singles 9-zone & doubles heatmaps."
+      "summary": "Offline iPhone badminton rally clipper and post-match review app: detects active rallies on-device, supports 0.1s boundary trimming, merged highlight export, automatic court calibration, and singles 9-zone & doubles heatmaps."
     },
     {
       "id": "hawkeye-innovations",

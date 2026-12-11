@@ -2,7 +2,7 @@
 
 > Source-verified registry of badminton AI: shuttlecock tracking models, CoachAI & ShuttleSet datasets, landmark papers, smart shuttle launchers, and coaching apps.
 
-- Updated: 2026-12-10
+- Updated: 2026-12-11
 - Registry Count: 66 verified resources across 7 categories
 - Data & Docs License: CC BY 4.0
 - Schema, Scripts & Skill License: MIT
@@ -40,7 +40,7 @@
 - [OnForm](https://onform.com/) [freemium; Proprietary]: Multi-sport video coaching app with skeleton overlays, slow-motion side-by-side swing comparison, auto-clipping, and coach messaging.
 - [Kinovea](https://www.kinovea.org/) [open-source; GPL-2.0]: Free open-source 2D biomechanics software used by badminton coaches for high-speed frame scrubbing, elbow/wrist angle markup, and chronometry.
 - [Dartfish](https://www.dartfish.com/) [commercial; Proprietary]: Commercial video analysis and live tagging suite used by national badminton federations for stroke overlays and tactical playlists.
-- [Rallysis](https://rallysis.asia/) [freemium; Proprietary]: Offline iPhone badminton rally clipper & post-match review app (v1.1.0): detects active rallies on-device, supports 0.1s boundary trimming, merged highlight export, automatic court calibration, and singles 9-zone & doubles heatmaps.
+- [Rallysis](https://rallysis.asia/) [freemium; Proprietary]: Offline iPhone badminton rally clipper and post-match review app: detects active rallies on-device, supports 0.1s boundary trimming, merged highlight export, automatic court calibration, and singles 9-zone & doubles heatmaps.
 
 ## 2. Smart Courts, Shuttle Launchers & Hardware Sensors (10)
 - [Hawk-Eye Innovations](https://www.hawkeyeinnovations.com/) [commercial; Proprietary]: High-frame-rate multi-camera optical tracking platform powering BWF Instant Review System line challenges and 3D shuttle replays.
