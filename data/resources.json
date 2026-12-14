@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-14",
   "categories": [
     {
       "id": "consumer-apps",
@@ -282,8 +282,8 @@
       "pricingModel": "open-source",
       "license": "Apache-2.0",
       "githubRepo": "yo-WASSUP/Good-Badminton",
-      "starsSnapshot": 1209,
-      "verifiedAt": "2026-12-07",
+      "starsSnapshot": 1218,
+      "verifiedAt": "2026-12-14",
       "summary": "Open-source AI badminton Hawk-Eye analysis system combining shuttlecock tracking, court line geometry, and shot classification."
     },
     {
@@ -295,8 +295,8 @@
       "pricingModel": "open-source",
       "license": "MIT-style / Custom",
       "githubRepo": "qaz812345/TrackNetV3",
-      "starsSnapshot": 343,
-      "verifiedAt": "2026-12-07",
+      "starsSnapshot": 345,
+      "verifiedAt": "2026-12-14",
       "summary": "Official TrackNetV3 shuttlecock tracking model using background estimation frames, mixup augmentations, and trajectory rectification."
     },
     {
@@ -321,9 +321,9 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "nttcom/WASB-SBDT",
-      "starsSnapshot": 214,
+      "starsSnapshot": 216,
       "year": 2023,
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-14",
       "summary": "Official BMVC 2023 high-resolution sports ball/shuttlecock tracking baseline benchmarked explicitly on badminton alongside four ball sports."
     },
     {
@@ -400,8 +400,8 @@
       "pricingModel": "open-source",
       "license": "Unspecified",
       "githubRepo": "AnInsomniacy/tracknet-series-pytorch",
-      "starsSnapshot": 42,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 43,
+      "verifiedAt": "2026-12-14",
       "summary": "Unified PyTorch implementation of TrackNet family models with pretrained weights for fast small-object sports video."
     },
     {
@@ -413,8 +413,8 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "adithyanraj03/CourtKeyNet",
-      "starsSnapshot": 11,
-      "verifiedAt": "2026-12-07",
+      "starsSnapshot": 12,
+      "verifiedAt": "2026-12-14",
       "summary": "MIT-licensed badminton court keypoint detector utilizing octave features, polar transform attention, and geometric consistency checks."
     },
     {
@@ -452,8 +452,8 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "wywyWang/CoachAI-Projects",
-      "starsSnapshot": 296,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 299,
+      "verifiedAt": "2026-12-14",
       "summary": "Official NYCU CoachAI hub hosting ShuttleSet datasets, ShuttleNet, DyMF movement forecasting, and CoachAI challenge baselines."
     },
     {
@@ -465,8 +465,8 @@
       "pricingModel": "open-source",
       "license": "Unspecified",
       "githubRepo": "waylean/shuttleposereview",
-      "starsSnapshot": 158,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 160,
+      "verifiedAt": "2026-12-14",
       "summary": "Badminton stroke and footwork motion review application built around pose estimation overlays for enthusiast self-critique."
     },
     {
@@ -557,8 +557,8 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "KiranYelisetti/badminton-ai-analysis",
-      "starsSnapshot": 18,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 19,
+      "verifiedAt": "2026-12-14",
       "summary": "Phone-camera computer vision pipeline performing badminton rule validation, server positioning tracking, and automated rally scoring."
     },
     {
@@ -570,8 +570,8 @@
       "pricingModel": "open-source",
       "license": "Custom / Research",
       "githubRepo": "amramer/Badminton-visionAI",
-      "starsSnapshot": 15,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 16,
+      "verifiedAt": "2026-12-14",
       "summary": "Modular badminton analytics dashboard coupling YOLOv8 player tracking, TrackNet shuttle paths, court homography, and shot labeling."
     },
     {
